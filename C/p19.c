@@ -45,6 +45,7 @@ int main()
     return 0;
 }
 
+// Function to reverse a string(characters) in place
 void reverseString(char *str)
 {
     int n = strlen(str);
